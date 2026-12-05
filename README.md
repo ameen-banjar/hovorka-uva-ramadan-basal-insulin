@@ -1,6 +1,6 @@
 # Equilibrium, contraction and periodic entrainment of two type 1 diabetes models under Ramadan time-restricted feeding — code and outputs
 
-Code and derived outputs for the article *Equilibrium, Contraction, and Periodic Entrainment of Two Type 1 Diabetes Models under Ramadan Time-Restricted Feeding: A Mathematical Analysis of Basal Insulin Reduction* (Ameen Banjar, University of Jeddah; submitted to *Mathematics*, MDPI). Release v1.1.0 adds the analyses of the first revision (November 2026); v1.0.0 is the code as first submitted.
+Code and derived outputs for the article *Equilibrium, Contraction, and Periodic Entrainment of Two Type 1 Diabetes Models under Ramadan Time-Restricted Feeding: A Mathematical Analysis of Basal Insulin Reduction* (Ameen Banjar, University of Jeddah; *Mathematics* **2026**, 14(23), 4503, https://doi.org/10.3390/math14234503). Release v1.1.0 adds the analyses of the first revision (November 2026); v1.0.0 is the code as first submitted.
 
 ## Contents
 
@@ -86,7 +86,10 @@ What is reused rather than recomputed: the archived UVA/Padova 30-day run in `da
 - AI assistance (Claude Code, Anthropic; model Claude Opus 5.5, October and November 2026) is disclosed in the article (§2.5 and Acknowledgments).
 
 ## Citation
-See `CITATION.cff`. Please cite the article and this repository (DOI from Zenodo).
+Please cite the article and this repository (see `CITATION.cff`):
+
+- Banjar, A. Equilibrium, Contraction, and Periodic Entrainment of Two Type 1 Diabetes Models Under Ramadan Time-Restricted Feeding: A Mathematical Analysis of Basal Insulin Reduction. *Mathematics* **2026**, 14(23), 4503. https://doi.org/10.3390/math14234503
+- Code and outputs: release v1.1.0, https://doi.org/10.5281/zenodo.24612690
 
 ## License
 MIT (see `LICENSE`).

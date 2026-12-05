@@ -9,3 +9,19 @@ authors:
     given-names: Ameen
     affiliation: "University of Jeddah"
     orcid: "https://orcid.org/0000-0002-0871-5153"
+preferred-citation:
+  type: article
+  title: "Equilibrium, Contraction, and Periodic Entrainment of Two Type 1 Diabetes Models Under Ramadan Time-Restricted Feeding: A Mathematical Analysis of Basal Insulin Reduction"
+  authors:
+    - family-names: Banjar
+      given-names: Ameen
+      affiliation: "University of Jeddah"
+      orcid: "https://orcid.org/0000-0002-0871-5153"
+  journal: "Mathematics"
+  year: 2026
+  volume: 14
+  issue: 23
+  start: 4503
+  doi: "10.3390/math14234503"
+  publisher:
+    name: "MDPI"
